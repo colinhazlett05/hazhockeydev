@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Request Received | HazHD</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600&family=DM+Serif+Display:ital@0;1&family=Oswald:wght@600;700&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    background: #F4F8FB;
+    font-family: 'DM Sans', sans-serif;
+    min-height: 100vh;
+    display: flex; align-items: center; justify-content: center;
+    padding: 2rem;
+  }
+  .card {
+    background: #fff;
+    border-radius: 20px;
+    padding: 4rem 3rem;
+    max-width: 520px;
+    width: 100%;
+    text-align: center;
+    box-shadow: 0 12px 40px rgba(11,30,61,0.12);
+    border: 1px solid #E2E8F0;
+  }
+  .check {
+    width: 72px; height: 72px;
+    background: linear-gradient(135deg, #1E6FBF, #0B1E3D);
+    border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 2rem;
+    margin: 0 auto 2rem;
+  }
+  .logo {
+    font-family: 'Oswald', sans-serif;
+    font-size: 1.4rem;
+    color: #0B1E3D;
+    margin-bottom: 2rem;
+    letter-spacing: 0.04em;
+  }
+  .logo span { color: #1E6FBF; }
+  h1 {
+    font-family: 'DM Serif Display', serif;
+    font-size: 2.2rem;
+    color: #0B1E3D;
+    margin-bottom: 1rem;
+    line-height: 1.2;
+  }
+  h1 em { font-style: italic; color: #1E6FBF; }
+  p {
+    font-size: 1rem;
+    color: #4A5568;
+    line-height: 1.75;
+    font-weight: 300;
+    margin-bottom: 0.8rem;
+  }
+  .divider {
+    border: none; border-top: 1px solid #E2E8F0;
+    margin: 2rem 0;
+  }
+  .contact-row {
+    display: flex; flex-direction: column; gap: 0.6rem;
+    margin-bottom: 2rem;
+  }
+  .contact-row a {
+    font-size: 0.88rem;
+    color: #1E6FBF;
+    text-decoration: none;
+    font-weight: 500;
+  }
+  .contact-row a:hover { text-decoration: underline; }
+  .btn-home {
+    display: inline-block;
+    background: #0B1E3D;
+    color: #fff;
+    font-weight: 600;
+    font-size: 0.92rem;
+    padding: 0.9rem 2.2rem;
+    border-radius: 7px;
+    text-decoration: none;
+    transition: background 0.2s;
+  }
+  .btn-home:hover { background: #1E6FBF; }
+</style>
+</head>
+<body>
+  <div class="card">
+    <div class="logo">Haz<span>HD</span></div>
+    <div class="check">✅</div>
+    <h1>You're all <em>set!</em></h1>
+    <p>Your booking request has been received. Colin will be in touch within <strong>24 hours</strong> to confirm your session details.</p>
+    <p>In the meantime, feel free to reach out directly.</p>
+    <hr class="divider">
+    <div class="contact-row">
+      <a href="mailto:hazhockeydev@gmail.com">📧 hazhockeydev@gmail.com</a>
+      <a href="tel:+18478484767">📞 (847) 848-4767</a>
+      <a href="https://instagram.com/hazhockeydev" target="_blank">📸 @hazhockeydev</a>
+    </div>
+    <a href="/" class="btn-home">← Back to HazHD</a>
+  </div>
+</body>
+</html>
